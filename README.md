@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Figma Tokens](https://www.figma.com/community/plugin/843461159747178978/Figma-Tokens) – Manage design tokens inside Figma.
 - [Design Lint](https://www.figma.com/community/plugin/801080401028363232/Design-Lint) – Find and fix design inconsistencies.
 - [Themer](https://www.figma.com/community/plugin/778019280314046260/Themer) – Apply theme styles to Figma files.
+- [Tkinter Designer](https://github.com/ParthJadhav/Tkinter-Designer) — Generate Python Tkinter code and image assets from Figma frames.
 
 ## Icons & Illustrations
 
