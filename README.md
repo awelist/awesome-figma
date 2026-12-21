@@ -62,6 +62,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Feather Icons](https://www.figma.com/community/file/747985438961161323/Feather-Icons) – Simple, clean icons.
 - [Streamline Icons](https://www.streamlinehq.com/) – Thousands of customizable vector icons.
 - [Humaaans](https://www.figma.com/community/file/884002884741180470/Humaaans-Library) – Illustrated people library.
+- [FamilyStories Avatars](https://www.figma.com/community/file/1716650368594681405) – Customizable Open Peeps portraits with swappable hairstyles, glasses, facial hair and frames.
 - [unDraw](https://undraw.co/illustrations) – Open-source illustrations.
 
 ## Learning Resources
